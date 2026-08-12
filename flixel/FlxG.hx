@@ -182,7 +182,7 @@ class FlxG
 	 * HaxeFlixel includes several available scale modes, which are located in `flixel.system.scaleModes`.
 	 * However, you may also create a class which extends `BaseScaleMode`, and override its behavior according to your needs.
 	 */
-	public static var scaleMode(default, set):BaseScaleMode = new RatioScaleMode();
+	public static var scaleMode(default, set):BaseScaleMode = new RatioScaleMode(true);
 
 	/**
 	 * Use this to toggle between fullscreen and normal mode. Works on CPP, Neko and Flash.
